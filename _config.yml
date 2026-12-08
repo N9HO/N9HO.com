@@ -1,0 +1,3 @@
+# Jekyll skips dot-folders by default; serve the Tesla Fleet API public key.
+include:
+  - .well-known
